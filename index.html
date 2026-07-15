@@ -1,353 +1,116 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Superpicks — Privacy Policy & Terms of Use</title>
-<meta name="description" content="Privacy Policy and Terms of Use for Superpicks: Football Prediction & Scores.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Superpicks — Support</title>
 <style>
-  :root {
-    --green: #00B368;
-    --green-dark: #00894F;
-    --ink: #12181C;
-    --ink-soft: #46545E;
-    --line: #E4E9EC;
-    --bg: #F6F8F9;
-    --card: #FFFFFF;
-    --amber: #FFB020;
-    --maxw: 760px;
+  :root{
+    --bg:#0E1512; --card:#17211C; --raised:#1F2B24; --line:#26332C;
+    --gold:#F4C430; --fg:#FFFFFF; --muted:#9BB0A5;
   }
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-    color: var(--ink);
-    background: var(--bg);
-    line-height: 1.65;
-    -webkit-font-smoothing: antialiased;
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    padding:44px 20px 72px;
   }
-  a { color: var(--green-dark); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-
-  header {
-    background: linear-gradient(135deg, var(--green) 0%, var(--green-dark) 100%);
-    color: #fff;
-    padding: 48px 24px 40px;
+  .wrap{max-width:720px;margin:0 auto}
+  .hero{display:flex;align-items:center;gap:14px;margin-bottom:10px}
+  .dot{width:52px;height:52px;border-radius:14px;
+    background:linear-gradient(135deg,#F4C430,#E39A1B);
+    display:flex;align-items:center;justify-content:center;
+    color:var(--bg);font-weight:800;font-size:26px}
+  h1{font-size:32px;margin:0}
+  .tag{color:var(--muted);margin:0 0 34px;font-size:15px}
+  h2{font-size:17px;margin:34px 0 10px;color:var(--gold)}
+  p,li{color:#D8E4DC}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:22px 0 8px}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:16px 18px;text-decoration:none;display:block;
+    transition:border-color .15s ease
   }
-  .head-inner { max-width: var(--maxw); margin: 0 auto; }
-  .brand { display: flex; align-items: center; gap: 14px; margin-bottom: 22px; }
-  .brand-badge {
-    width: 46px; height: 46px; border-radius: 50%;
-    background: rgba(255,255,255,0.18);
-    display: flex; align-items: center; justify-content: center;
-    font-size: 24px;
+  .card:hover{border-color:var(--gold)}
+  .card b{color:var(--fg);display:block;margin-bottom:3px}
+  .card span{color:var(--muted);font-size:13px}
+  .contact{
+    background:var(--raised);border:1px solid var(--line);
+    border-radius:14px;padding:18px;margin:16px 0
   }
-  .brand-name {
-    font-family: 'Space Grotesk', sans-serif;
-    font-weight: 700; font-size: 22px; letter-spacing: -0.01em;
+  .contact a{color:var(--gold);font-weight:600;font-size:18px}
+  .qa{border-bottom:1px solid var(--line);padding:14px 0}
+  .qa:last-child{border-bottom:none}
+  .qa b{display:block;margin-bottom:3px}
+  .qa p{margin:0;color:var(--muted);font-size:14px}
+  a{color:var(--gold)}
+  footer{
+    margin-top:44px;padding-top:20px;border-top:1px solid var(--line);
+    color:var(--muted);font-size:13px
   }
-  header h1 {
-    font-family: 'Space Grotesk', sans-serif;
-    font-weight: 700; font-size: clamp(28px, 6vw, 40px);
-    margin: 0 0 12px; letter-spacing: -0.02em; line-height: 1.1;
-  }
-  .meta { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 18px; }
-  .pill {
-    display: inline-block; font-family: 'Space Grotesk', sans-serif;
-    font-weight: 600; font-size: 13px; letter-spacing: 0.02em;
-    padding: 5px 12px; border-radius: 999px;
-    background: rgba(255,255,255,0.2); color: #fff;
-  }
-  .pill.age { background: var(--amber); color: #3a2a00; }
-  .effective { font-size: 14px; color: rgba(255,255,255,0.9); }
-
-  main { max-width: var(--maxw); margin: 0 auto; padding: 0 24px 80px; }
-
-  .notice {
-    background: #FFF6E6; border: 1px solid #F5D98A;
-    border-radius: 14px; padding: 18px 20px; margin: 32px 0;
-    font-size: 15px; color: #6b4e00;
-  }
-  .notice strong { color: #5a3f00; }
-
-  nav.toc {
-    background: var(--card); border: 1px solid var(--line);
-    border-radius: 16px; padding: 22px 24px; margin: 32px 0 8px;
-  }
-  nav.toc h2 {
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em;
-    color: var(--ink-soft); margin: 0 0 14px;
-  }
-  nav.toc ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 32px; }
-  nav.toc li { margin-bottom: 7px; font-size: 14.5px; }
-  @media (max-width: 520px) { nav.toc ol { columns: 1; } }
-
-  section.doc { margin-top: 48px; }
-  .doc-label {
-    font-family: 'Space Grotesk', sans-serif;
-    font-weight: 700; font-size: 12px; letter-spacing: 0.12em;
-    text-transform: uppercase; color: var(--green-dark);
-    padding-bottom: 8px; border-bottom: 2px solid var(--green);
-    display: inline-block; margin-bottom: 20px;
-  }
-  h2.section-title {
-    font-family: 'Space Grotesk', sans-serif;
-    font-weight: 700; font-size: 26px; letter-spacing: -0.01em;
-    margin: 0 0 8px;
-  }
-  h3 {
-    font-family: 'Space Grotesk', sans-serif;
-    font-weight: 600; font-size: 18px; letter-spacing: -0.005em;
-    margin: 34px 0 6px; scroll-margin-top: 20px;
-  }
-  h3 .num { color: var(--green); font-weight: 700; margin-right: 8px; }
-  p { margin: 0 0 14px; color: var(--ink); }
-  ul { margin: 0 0 16px; padding-left: 22px; }
-  li { margin-bottom: 8px; }
-  .soft { color: var(--ink-soft); }
-
-  hr.div { border: none; border-top: 1px solid var(--line); margin: 56px 0; }
-
-  footer {
-    border-top: 1px solid var(--line); padding: 32px 24px 60px;
-    text-align: center; color: var(--ink-soft); font-size: 14px;
-  }
-  footer .backtop { display: inline-block; margin-top: 8px; font-weight: 600; }
-
-  :focus-visible { outline: 3px solid var(--green); outline-offset: 2px; border-radius: 4px; }
-  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
 </head>
 <body>
+<div class="wrap">
 
-<header>
-  <div class="head-inner">
-    <div class="brand">
-      <div class="brand-badge">⚽</div>
-      <div class="brand-name">Superpicks</div>
-    </div>
-    <h1>Privacy Policy &amp; Terms of Use</h1>
-    <p style="margin:0; color:rgba(255,255,255,0.92); max-width:52ch;">
-      For <strong>Superpicks: Football Prediction &amp; Scores</strong>. Please read
-      this page carefully before using the app.
-    </p>
-    <div class="meta">
-      <span class="pill age">18+ ONLY</span>
-      <span class="pill">Predictions are informational</span>
-      <span class="effective">Effective: 14 July 2026</span>
+  <div class="hero">
+    <div class="dot">S</div>
+    <div>
+      <h1>Superpicks</h1>
     </div>
   </div>
-</header>
+  <p class="tag">Football predictions, live scores, tables and stats.</p>
 
-<main>
-
-  <div class="notice">
-    <strong>Important:</strong> Superpicks provides football predictions, statistics and
-    scores for informational and entertainment purposes only. Predictions are opinions,
-    are not guaranteed to be accurate, and do not constitute betting or financial advice.
-    Superpicks is not a gambling service and is not affiliated with any bookmaker. The app
-    is intended for users aged 18 and over. If you choose to gamble, please do so responsibly.
+  <h2>Get in touch</h2>
+  <p>Questions, bugs, subscription problems or feedback — email us and we'll reply as soon as we can.</p>
+  <div class="contact">
+    <a href="mailto:stunnerconsult@gmail.com">stunnerconsult@gmail.com</a>
   </div>
 
-  <nav class="toc" aria-label="Contents">
-    <h2>On this page</h2>
-    <ol>
-      <li><a href="#p-intro">Privacy: Overview</a></li>
-      <li><a href="#p-collect">Information we collect</a></li>
-      <li><a href="#p-use">How we use information</a></li>
-      <li><a href="#p-third">Third-party services</a></li>
-      <li><a href="#p-ads">Advertising</a></li>
-      <li><a href="#p-retention">Data retention</a></li>
-      <li><a href="#p-children">Age requirement</a></li>
-      <li><a href="#p-rights">Your choices</a></li>
-      <li><a href="#p-changes">Changes</a></li>
-      <li><a href="#t-accept">Terms: Acceptance</a></li>
-      <li><a href="#t-nature">Nature of predictions</a></li>
-      <li><a href="#t-responsible">Responsible play</a></li>
-      <li><a href="#t-eligibility">Eligibility</a></li>
-      <li><a href="#t-use">Acceptable use</a></li>
-      <li><a href="#t-liability">Disclaimers &amp; liability</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ol>
-  </nav>
+  <h2>Common questions</h2>
 
-  <!-- PRIVACY POLICY -->
-  <section class="doc" id="privacy">
-    <span class="doc-label">Part 1 — Privacy Policy</span>
-    <h2 class="section-title">How Superpicks handles your data</h2>
+  <div class="qa">
+    <b>How do I cancel Superpicks Pro?</b>
+    <p>Open the Settings app on your iPhone, tap your name, then Subscriptions, then Superpicks. Cancel at least 24 hours before your period ends to avoid renewing. Cancelling is handled by Apple, not by us.</p>
+  </div>
 
-    <h3 id="p-intro"><span class="num">1.</span>Overview</h3>
-    <p>
-      This Privacy Policy explains what information Superpicks ("we", "us", the "app")
-      collects, how it is used, and the choices available to you. Superpicks does not
-      require you to create an account, and we do not ask for your name, address, or
-      payment details to use the app's core features.
-    </p>
+  <div class="qa">
+    <b>I subscribed but Pro isn't showing.</b>
+    <p>Open Superpicks, go to Settings, and tap "Restore purchases". If it still doesn't appear, email us with the Apple Account you used.</p>
+  </div>
 
-    <h3 id="p-collect"><span class="num">2.</span>Information we collect</h3>
-    <p>We keep data collection to a minimum. The app may process:</p>
-    <ul>
-      <li><strong>On-device settings.</strong> Small preferences, such as your acknowledgment
-        of our disclaimer, are stored locally on your device and are not transmitted to us.</li>
-      <li><strong>Usage &amp; diagnostic data.</strong> Aggregated, anonymised information about
-        how the app is used and technical crash data, to help us fix problems and improve
-        features. This does not identify you personally.</li>
-      <li><strong>Device &amp; advertising identifiers.</strong> Where advertising or analytics
-        services are used, they may access identifiers such as your device's advertising ID,
-        app version, and general region, as described below.</li>
-    </ul>
-    <p class="soft">
-      We do not knowingly collect sensitive personal information, and we do not sell your
-      personal data.
-    </p>
+  <div class="qa">
+    <b>Why are the Premier League tables empty?</b>
+    <p>The major European leagues run from August to May. Between seasons there are no matches played, so there is no table to show. Pick MLS, Brazil or Norway to see in-season data.</p>
+  </div>
 
-    <h3 id="p-use"><span class="num">3.</span>How we use information</h3>
-    <ul>
-      <li>To display football fixtures, live scores, league tables and predictions.</li>
-      <li>To operate, maintain, and improve the app's performance and reliability.</li>
-      <li>To understand general usage trends in an aggregated form.</li>
-      <li>To display advertising that helps keep the app free, where applicable.</li>
-    </ul>
+  <div class="qa">
+    <b>How do I turn notifications on or off?</b>
+    <p>Open the Settings app on your iPhone, find Superpicks, and use the Notifications switch. Notifications are optional and only alert you when a new tip is published.</p>
+  </div>
 
-    <h3 id="p-third"><span class="num">4.</span>Third-party services</h3>
-    <p>Superpicks relies on trusted third-party providers to deliver its features:</p>
-    <ul>
-      <li><strong>API-Football (API-Sports).</strong> Supplies fixtures, live scores, league
-        tables and statistics. Requests are made to their servers to retrieve match data.</li>
-      <li><strong>Google Firebase.</strong> May be used for anonymous analytics, crash
-        reporting, and push notifications about matches and predictions.</li>
-      <li><strong>Google AdMob.</strong> May be used to display advertising within the app.</li>
-    </ul>
-    <p>
-      These providers process data under their own privacy policies. We encourage you to
-      review Google's privacy policy at
-      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.
-    </p>
+  <div class="qa">
+    <b>Can I get a refund?</b>
+    <p>Refunds for App Store purchases are handled by Apple. Visit reportaproblem.apple.com and sign in with your Apple Account.</p>
+  </div>
 
-    <h3 id="p-ads"><span class="num">5.</span>Advertising</h3>
-    <p>
-      If advertising is shown, third-party ad providers such as Google AdMob may use device
-      and advertising identifiers to serve relevant ads and measure their performance. You can
-      typically reset or limit ad personalisation in your device settings under
-      <em>Google &rarr; Ads</em>.
-    </p>
+  <div class="qa">
+    <b>Do you take bets?</b>
+    <p>No. Superpicks publishes predictions and football data for entertainment only. We are not a bookmaker, we accept no wagers or deposits, and we pay out no winnings.</p>
+  </div>
 
-    <h3 id="p-retention"><span class="num">6.</span>Data retention</h3>
-    <p>
-      On-device preferences remain until you clear the app's data or uninstall it. Anonymised
-      analytics and diagnostic data are retained by our service providers according to their
-      standard retention periods.
-    </p>
+  <h2>Legal</h2>
+  <div class="cards">
+    <a class="card" href="terms.html"><b>Terms of Use</b><span>Your agreement with us</span></a>
+    <a class="card" href="privacy.html"><b>Privacy Policy</b><span>What data is handled</span></a>
+    <a class="card" href="disclaimer.html"><b>Disclaimer</b><span>Entertainment only, 18+</span></a>
+  </div>
 
-    <h3 id="p-children"><span class="num">7.</span>Age requirement</h3>
-    <p>
-      Superpicks is intended solely for users aged <strong>18 and over</strong>. We do not
-      knowingly collect information from anyone under 18. If you believe a minor has used the
-      app, please contact us and we will take appropriate action.
-    </p>
+  <footer>
+    Superpicks is published by Synergy.<br>
+    For entertainment and informational purposes only. We do not accept wagers or deposits. 18+. Please play responsibly.
+  </footer>
 
-    <h3 id="p-rights"><span class="num">8.</span>Your choices</h3>
-    <ul>
-      <li>You can clear locally stored data at any time via your device's app settings.</li>
-      <li>You can limit ad personalisation through your device's advertising settings.</li>
-      <li>You can uninstall the app to stop all further data processing by the app.</li>
-    </ul>
-
-    <h3 id="p-changes"><span class="num">9.</span>Changes to this policy</h3>
-    <p>
-      We may update this Privacy Policy from time to time. Material changes will be reflected
-      by updating the "Effective" date at the top of this page. Continued use of the app after
-      changes take effect constitutes acceptance of the updated policy.
-    </p>
-  </section>
-
-  <hr class="div">
-
-  <!-- TERMS OF USE -->
-  <section class="doc" id="terms">
-    <span class="doc-label">Part 2 — Terms of Use</span>
-    <h2 class="section-title">The rules for using Superpicks</h2>
-
-    <h3 id="t-accept"><span class="num">1.</span>Acceptance of terms</h3>
-    <p>
-      By downloading, installing, or using Superpicks, you agree to these Terms of Use and to
-      the Privacy Policy above. If you do not agree, please do not use the app.
-    </p>
-
-    <h3 id="t-nature"><span class="num">2.</span>Nature of predictions</h3>
-    <p>
-      Predictions, tips, confidence ratings, and statistics provided in Superpicks are
-      <strong>opinions offered for informational and entertainment purposes only</strong>.
-      They are not guaranteed to be accurate or complete, and past performance is not an
-      indicator of future results. Nothing in the app constitutes betting advice, financial
-      advice, or an inducement to gamble.
-    </p>
-
-    <h3 id="t-responsible"><span class="num">3.</span>Responsible play</h3>
-    <p>
-      Superpicks is not a gambling operator and does not accept bets, process wagers, or
-      facilitate any real-money gambling. It is not affiliated with, and does not endorse, any
-      bookmaker or betting platform. If you choose to gamble elsewhere, you do so entirely at
-      your own risk and responsibility. Gambling can be addictive — please play responsibly
-      and seek help if you feel you may have a problem.
-    </p>
-
-    <h3 id="t-eligibility"><span class="num">4.</span>Eligibility</h3>
-    <p>
-      You must be at least <strong>18 years of age</strong> (or the age of majority in your
-      jurisdiction, if higher) to use Superpicks. By using the app you confirm that you meet
-      this requirement.
-    </p>
-
-    <h3 id="t-use"><span class="num">5.</span>Acceptable use</h3>
-    <p>You agree not to:</p>
-    <ul>
-      <li>Use the app for any unlawful purpose or in violation of any applicable laws.</li>
-      <li>Attempt to reverse-engineer, disrupt, or interfere with the app or its services.</li>
-      <li>Copy, scrape, resell, or redistribute data provided within the app without permission.</li>
-    </ul>
-
-    <h3 id="t-liability"><span class="num">6.</span>Disclaimers &amp; limitation of liability</h3>
-    <p>
-      The app and its content are provided "as is" and "as available" without warranties of
-      any kind, whether express or implied. Match data is supplied by third parties and may
-      contain delays, errors, or omissions. To the fullest extent permitted by law, Superpicks
-      and its developer shall not be liable for any loss or damage — including any losses
-      arising from gambling decisions — resulting from your use of, or reliance on, the app or
-      its content.
-    </p>
-    <p>
-      We may modify, suspend, or discontinue the app or any of its features at any time
-      without notice.
-    </p>
-  </section>
-
-  <hr class="div">
-
-  <section id="contact">
-    <span class="doc-label">Contact</span>
-    <h2 class="section-title">Get in touch</h2>
-    <p>
-      For any questions about this Privacy Policy or these Terms of Use, please contact us at:
-    </p>
-    <p style="font-size:17px;">
-      <strong>Email:</strong>
-      <a href="mailto:stunnerconsult@gmail.com">stunnerconsult@gmail.com</a>
-    </p>
-    <p class="soft">Superpicks is developed and published by Synergy.</p>
-  </section>
-
-</main>
-
-<footer>
-  <div>&copy; 2026 Synergy · Superpicks: Football Prediction &amp; Scores</div>
-  <a class="backtop" href="#privacy">Back to top ↑</a>
-</footer>
-
+</div>
 </body>
 </html>
